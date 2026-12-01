@@ -77,7 +77,7 @@ You will see three traffic profiles: an M365 profile, a **Private profile** and 
 
 We will only focus on the **Microsoft 365 Traffic forwarding profile**. Because this is the only profile that’s included in the Entra ID P1 or P2 license. For the other two you need an additional Microsoft Entra Internet Access or Microsoft Entra Suite license.
 
-[Global Secure Access traffic forwarding profiles - Global Secure Access | Microsoft Learn](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-traffic-forwarding)
+[https://learn.microsoft.com/en-us/entra/global-secure-access/concept-traffic-forwarding](https://learn.microsoft.com/en-us/entra/global-secure-access/concept-traffic-forwarding)
 
 Select the Microsoft 365 traffic forwarding profile and enable it.
 
@@ -121,7 +121,7 @@ Create an **Intunewin** package.
   <img src="{{ img | append: '15-image15.png' | relative_url }}" alt="Create an Intunewin package.">
 </figure>
 
-Microsoft has made a great script to use and shows how to package it. https://[learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client#package-the-client](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client)
+[https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client#package-the-client](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client)
 
 We will upload this package in **Intune**.
 
@@ -173,7 +173,8 @@ Assign the package to your All Users**, All Devices** or **selected groups** and
 
 We can use remediation scripts to prevent standard users from disabling the client.
 
-Microsoft has made these scripts also for you. You only have to add them in Intune. https://[learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client#configure-global-secure-access-client-settings-by-using-intune](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client)
+Microsoft has made these scripts also for you. You only have to add them in Intune. 
+[https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client#configure-global-secure-access-client-settings-by-using-intune](https://learn.microsoft.com/en-us/entra/global-secure-access/how-to-install-windows-client)
 
 Go to Intune – Devices – Scripts and remediations – Create
 
@@ -257,17 +258,16 @@ In the **Global Secure Access** **Dashboard** you can see the **Traffic Usage**.
 
 ## Prerequisites
 
-You must have an administrator with at least the following roles assigned. Global
+You must have an administrator with at least the following roles assigned:
+**Global Secure Access Administrator** role in **Microsoft Entra ID to enable traffic profiles.** 
+**Conditional Access Administrator** role to create and interact with **Conditional Access policies.**
+An **Entra ID P1** or **P2 license** needs to be assigned.
 
-**Secure Access Administrator** role in **Microsoft Entra ID to enable traffic profiles. Conditional**
-
-**Access Administrator** role to create and interact with **Conditional Access policies.** An **Entra ID P1** or **P2 license** needs to be assigned.
-
-to your tenant to be able to set up **Traffic** **Forwarding Profiles** for **Microsoft 365 traffic.** For all other profiles you need to have additional licenses.
+to your tenant to be able to set up **Traffic Forwarding Profiles** for **Microsoft 365 traffic.** For all other profiles you need to have additional licenses.
 
 Check the following Microsoft link to compare features:
 
-https://[learn.microsoft.com/en-gb/entra/global-secure-access/overview-what-is-global-secure-access#feature-comparison-table](https://learn.microsoft.com/en-gb/entra/global-secure-access/overview-what-is-global-secure-access)
+[https://learn.microsoft.com/en-gb/entra/global-secure-access/overview-what-is-global-secure-access#feature-comparison-table](https://learn.microsoft.com/en-gb/entra/global-secure-access/overview-what-is-global-secure-access)
 
 
 
