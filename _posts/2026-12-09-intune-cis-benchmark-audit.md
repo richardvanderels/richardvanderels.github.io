@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Intune CIS Benchmark"
-date: 2026-12-09 14:00:00 +0100
+date: 2026-12-09 11:50:00 +0100
 categories: [Intune, Security]
 tags: [Intune, Security baselines, CIS, Windows 11, Audit]
 description: "Microsoft implemented a CIS Microsoft Intune for Windows 11 Benchmark Security Baseline."
